@@ -1,1 +1,2 @@
 Add your approved VESPER product photos and logo here, then update index.html to display them.
+vesper-tshirt.png
